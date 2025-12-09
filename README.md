@@ -1,2 +1,2 @@
-# SAD-tukorea
+# SAD-TU Korea
 한국공학대 시스템분석설계 최종발표자료 아카이브
